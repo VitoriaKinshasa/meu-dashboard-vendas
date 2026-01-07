@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titulo": "O Pequeno Príncipe",
+    "regras": {
+      "genero": "filosofia",
+      "tempo": "curto",
+      "complexidade": "baixa"
+    },
+    "explicacao": "Ideal para leitura rápida e reflexiva."
+  },
+  {
+    "id": 2,
+    "titulo": "Sherlock Holmes: Um Estudo em Vermelho",
+    "regras": {
+      "genero": "misterio",
+      "tempo": "medio",
+      "complexidade": "media"
+    },
+    "explicacao": "Clássico de mistério com raciocínio lógico."
+  },
+  {
+    "id": 3,
+    "titulo": "Duna",
+    "regras": {
+      "genero": "ficcao",
+      "tempo": "longo",
+      "complexidade": "alta"
+    },
+    "explicacao": "Obra complexa de construção de mundo (world-building)."
+  },
+  {
+    "id": 4,
+    "titulo": "O Código Da Vinci",
+    "regras": {
+      "genero": "misterio",
+      "tempo": "medio",
+      "complexidade": "baixa"
+    },
+    "explicacao": "Thriller ágil e envolvente."
+  }
+]
